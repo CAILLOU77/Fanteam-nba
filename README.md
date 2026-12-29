@@ -29,3 +29,15 @@ El sesgo se calcula como resultado menos proyección. Un valor negativo indica q
 - Un resultado de cero cuenta como observación. Solo los valores `NULL` quedan pendientes.
 - Si se sustituye el cero de C por `NULL`, queda un resultado evaluado para C con error absoluto de 1.
 - Si faltan todos los resultados de B, sus dos métricas quedan en `NULL` y aparece al final de la tabla.
+
+## Repetir las pruebas sin instalar SQLite por separado
+
+Con Python 3.10 o superior, desde la raíz del repositorio:
+
+```sh
+python3 -m unittest -v
+```
+
+[Cuatro pruebas](test_evaluacion.py) ejecutan la consulta en memoria. Cubren el orden de los resultados, la diferencia entre cero y un valor ausente, el caso sin observaciones y el sesgo nulo con error distinto de cero.
+
+[Ver ejecuciones en GitHub Actions](https://github.com/CAILLOU77/Fanteam-nba/actions/workflows/validacion.yml)
