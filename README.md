@@ -1,3 +1,7 @@
+[![FanTeam NBA · Error medio · sin el cero](portada.svg)](https://caillou77.github.io/CAILLOU77/#analisis)
+
+[![Pruebas](https://github.com/CAILLOU77/Fanteam-nba/actions/workflows/validacion.yml/badge.svg)](https://github.com/CAILLOU77/Fanteam-nba/actions/workflows/validacion.yml) · [Portafolio](https://caillou77.github.io/CAILLOU77/#analisis) · [English](https://caillou77.github.io/CAILLOU77/en.html)
+
 # FanTeam NBA · Evaluación de proyecciones con SQL
 
 ¿Cuánto se aleja una proyección del resultado registrado? Este ejercicio compara nueve registros ficticios de tres jugadores en SQLite. La consulta incluye los datos para que puedas repetir el análisis sin descargar archivos externos.
@@ -41,3 +45,8 @@ python3 -m unittest -v
 [Cuatro pruebas](test_evaluacion.py) ejecutan la consulta en memoria. Cubren el orden de los resultados, la diferencia entre cero y un valor ausente, el caso sin observaciones y el sesgo nulo con error distinto de cero.
 
 [Ver ejecuciones en GitHub Actions](https://github.com/CAILLOU77/Fanteam-nba/actions/workflows/validacion.yml)
+
+
+## English overview
+
+Run the self-contained SQLite query in evaluacion.sql. A zero counts as an observed score. A missing result stays out of the denominator. The three players are fictional.
