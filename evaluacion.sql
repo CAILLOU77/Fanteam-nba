@@ -19,6 +19,7 @@ errores AS (
 SELECT jugador,
        COUNT(error) AS evaluados,
        COUNT(*) - COUNT(error) AS pendientes,
+       ROUND(100.0 * COUNT(error) / COUNT(*), 1) AS cobertura_pct,
        ROUND(AVG(ABS(error)), 2) AS error_absoluto_medio,
        ROUND(AVG(error), 2) AS sesgo
 FROM errores
