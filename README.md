@@ -16,11 +16,15 @@ sqlite3 -header -column :memory: < evaluacion.sql
 
 También puedes copiar [la consulta completa](evaluacion.sql) en un editor de SQLite.
 
-| Jugador | Evaluados | Pendientes | Error absoluto medio | Sesgo |
-| --- | ---: | ---: | ---: | ---: |
-| B | 2 | 1 | 1.00 | 0.00 |
-| A | 3 | 0 | 2.67 | 0.00 |
-| C | 2 | 1 | 3.50 | −2.50 |
+| Jugador | Evaluados | Pendientes | Cobertura | Error absoluto medio | Sesgo |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| B | 2 | 1 | 66.7% | 1.00 | 0.00 |
+| A | 3 | 0 | 100.0% | 2.67 | 0.00 |
+| C | 2 | 1 | 66.7% | 3.50 | −2.50 |
+
+## Por qué importa la cobertura
+
+Ejecuta `python3 -m unittest -v test_evaluacion.Evaluacion.test_cero_frente_a_nulo` para comprobar el caso de calidad de datos más importante: `0` cuenta como resultado y `NULL` reduce la cobertura. La columna `cobertura_pct` de [evaluacion.sql](evaluacion.sql) hace visible esa diferencia en el mismo reporte.
 
 ## Interpretación
 
